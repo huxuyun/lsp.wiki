@@ -127,8 +127,8 @@ authorization: hxy-auth-v1/6107180b80ae42c0a821a5fe53ba615e/2016-07-18T02:21:45Z
 
 # 设置并启用
 {
-    "enabled": true, /*是否启用，true表示启用*/
-    "url": "http://img.huxuyun.com/logo.png", /*LOGO路径，LOGO可选择存储到百度云的BOS服务*/
+    "enabled": true, ### 是否启用，true表示启用 ###
+    "url": "http://img.huxuyun.com/logo.png", ###LOGO路径，LOGO可选择存储到百度云的BOS服务###
     "width": 100.0, /*宽*/
     "height": 100.0,/*高*/
     "x": 10.0,  /*横坐标*/
