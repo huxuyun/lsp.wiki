@@ -240,16 +240,16 @@ Content-Type: application/json;charset=UTF-8
 {
     "logos":[
        {
-         "id": 8795
-         "enabled": true, /*是否启用，true表示启用*/
-         "url": "http://img.huxuyun.com/logo.png", /*LOGO路径，LOGO可选择存储到百度云的BOS服务*/
+         "id": 8795,
+         "enabled": true, >     是否启用，true表示启用
+         "url": "http://img.huxuyun.com/logo.png", >   LOGO路径，LOGO可选择存储到百度云的BOS服务
          "width": 100.0, /*宽*/
          "height": 100.0,/*高*/
          "x": 10.0,  /*横坐标*/
          "y": 10.0   /*纵坐标*/
       },
        {
-         "id": 8796
+         "id": 8796,
          "enabled": false, /*是否启用，true表示启用*/
          "url": "http://img.huxuyun.com/logo.png", /*LOGO路径，LOGO可选择存储到百度云的BOS服务*/
          "width": 100.0, /*宽*/
