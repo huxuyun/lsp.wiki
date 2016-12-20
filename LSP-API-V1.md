@@ -62,12 +62,16 @@ authorization: {hxy-authorization-string}
 
 ```json 
 {
-    "enabled": true, //是否启用，true表示启用
-    "url": "http://img.huxuyun.com/logo.png", //LOGO路径，LOGO可选择存储到百度云的BOS服务
-    "width": 100.0, //宽
-    "height": 100.0,//高
-    "x": 10.0,  //横坐标
-    "y": 10.0   //纵坐标
+    "//":"是否启用，true表示启用",
+    "enabled": true, 
+    "//":" LOGO路径，LOGO可选择存储到百度云的BOS服务",
+    "url": "http://img.huxuyun.com/logo.png",
+    "//":"宽高",
+    "width": 100.0,
+    "height": 100.0,
+    "//":"坐标",
+    "x": 10.0, 
+    "y": 10.0 
 }
 
 ```
