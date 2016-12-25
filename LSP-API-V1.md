@@ -90,8 +90,70 @@ curl -X POST http://localhost:6969/lsp/api/v1/instance/get
         },
         "enabled":false
     },
-    "three":Object{...},
-    "four":Object{...},
+    "three":{
+        "id":226,
+        "first":{
+            "id":219,
+            "rtmpPullUrl":null,
+            "httpPullUrl":null,
+            "rtmPushUrl":"rtmp://push.huxuyun.com/live/42b1a2e2-7bf6-47aa-99e9-b401f8e013f9",
+            "enabledAudio":true,
+            "enabledVideo":true
+        },
+        "second":{
+            "id":220,
+            "rtmpPullUrl":null,
+            "httpPullUrl":null,
+            "rtmPushUrl":"rtmp://push.huxuyun.com/live/9dc30a98-e31a-4cfe-b966-7d269b0cb48e",
+            "enabledAudio":true,
+            "enabledVideo":true
+        },
+        "third":{
+            "id":221,
+            "rtmpPullUrl":null,
+            "httpPullUrl":null,
+            "rtmPushUrl":"rtmp://push.huxuyun.com/live/1039d76e-aacc-49b6-b9d3-bc7533acb1c9",
+            "enabledAudio":true,
+            "enabledVideo":true
+        },
+        "enabled":false
+    },
+    "four":{
+        "id":227,
+        "enabled":false,
+        "first":{
+            "id":219,
+            "rtmpPullUrl":null,
+            "httpPullUrl":null,
+            "rtmPushUrl":"rtmp://push.huxuyun.com/live/42b1a2e2-7bf6-47aa-99e9-b401f8e013f9",
+            "enabledAudio":true,
+            "enabledVideo":true
+        },
+        "second":{
+            "id":220,
+            "rtmpPullUrl":null,
+            "httpPullUrl":null,
+            "rtmPushUrl":"rtmp://push.huxuyun.com/live/9dc30a98-e31a-4cfe-b966-7d269b0cb48e",
+            "enabledAudio":true,
+            "enabledVideo":true
+        },
+        "third":{
+            "id":221,
+            "rtmpPullUrl":null,
+            "httpPullUrl":null,
+            "rtmPushUrl":"rtmp://push.huxuyun.com/live/1039d76e-aacc-49b6-b9d3-bc7533acb1c9",
+            "enabledAudio":true,
+            "enabledVideo":true
+        },
+        "fourth":{
+            "id":222,
+            "rtmpPullUrl":null,
+            "httpPullUrl":null,
+            "rtmPushUrl":"rtmp://push.huxuyun.com/live/c0e01cbf-5db7-455f-9989-cc6617684f62",
+            "enabledAudio":true,
+            "enabledVideo":true
+        }
+    },
     "in0":{
         "id":219,
         "rtmpPullUrl":null,
