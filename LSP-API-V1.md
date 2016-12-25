@@ -209,163 +209,74 @@ curl -X POST http://localhost:6969/lsp/api/v1/instance/reset
 ```
 将实例重置为系统默认配置，调用时请务必慎重！
 
+## 启用单屏输出模式（推荐）
+
+###请求举例
+```http
+curl -X POST http://localhost:6969/lsp/api/v1/instance/model/single
+```
+直播源中选择一路输出，是最场景的导播输出模式。
+
 ###响应举例
-```json
+```http
 {
-    "id":228,
-    "out":{
-        "id":223,
-        "enabled":true,
-        "customerRtmpPushUrl":null,
-        "customerRtmpPlayUrl":null,
-        "customerFlvPlayUrl":null,
-        "customerHlsPlayUrl":null,
-        "rtmpPlayUrl":"rtmp://play.huxuyun.com/live/2eb9c73b-483f-492b-9a88-052c556fd466",
-        "flvPlayUrl":"http://play.huxuyun.com/live/ff6671f0-6b75-4148-85fa-967ed118b1a3.flv",
-        "hlsPlayUrl":"http://play.huxuyun.com/live/ce19044e-d3c9-4f6f-9d6f-70378fd104bc.m3u8",
-        "width":640,
-        "height":360,
-        "audioBitrate":800,
-        "videoBitrate":48,
-        "gopCache":3,
-        "enabledCBR":false,
-        "qmin":31,
-        "qmax":1024,
-        "enabledAudio":true,
-        "enabledVideo":true,
-        "delayed":false,
-        "delay":0
-    },
-    "single":{
-        "id":224,
-        "enabled":true,
-        "currentChannel":{
-            "id":219,
-            "rtmpPullUrl":null,
-            "httpPullUrl":null,
-            "rtmPushUrl":"rtmp://push.huxuyun.com/live/42b1a2e2-7bf6-47aa-99e9-b401f8e013f9",
-            "enabledAudio":true,
-            "enabledVideo":true
-        }
-    },
-    "pip":{
-        "id":225,
-        "main":{
-            "id":219,
-            "rtmpPullUrl":null,
-            "httpPullUrl":null,
-            "rtmPushUrl":"rtmp://push.huxuyun.com/live/42b1a2e2-7bf6-47aa-99e9-b401f8e013f9",
-            "enabledAudio":true,
-            "enabledVideo":true
-        },
-        "child":{
-            "id":220,
-            "rtmpPullUrl":null,
-            "httpPullUrl":null,
-            "rtmPushUrl":"rtmp://push.huxuyun.com/live/9dc30a98-e31a-4cfe-b966-7d269b0cb48e",
-            "enabledAudio":true,
-            "enabledVideo":true
-        },
-        "enabled":false
-    },
-    "three":{
-        "id":226,
-        "first":{
-            "id":219,
-            "rtmpPullUrl":null,
-            "httpPullUrl":null,
-            "rtmPushUrl":"rtmp://push.huxuyun.com/live/42b1a2e2-7bf6-47aa-99e9-b401f8e013f9",
-            "enabledAudio":true,
-            "enabledVideo":true
-        },
-        "second":{
-            "id":220,
-            "rtmpPullUrl":null,
-            "httpPullUrl":null,
-            "rtmPushUrl":"rtmp://push.huxuyun.com/live/9dc30a98-e31a-4cfe-b966-7d269b0cb48e",
-            "enabledAudio":true,
-            "enabledVideo":true
-        },
-        "third":{
-            "id":221,
-            "rtmpPullUrl":null,
-            "httpPullUrl":null,
-            "rtmPushUrl":"rtmp://push.huxuyun.com/live/1039d76e-aacc-49b6-b9d3-bc7533acb1c9",
-            "enabledAudio":true,
-            "enabledVideo":true
-        },
-        "enabled":false
-    },
-    "four":{
-        "id":227,
-        "enabled":false,
-        "first":{
-            "id":219,
-            "rtmpPullUrl":null,
-            "httpPullUrl":null,
-            "rtmPushUrl":"rtmp://push.huxuyun.com/live/42b1a2e2-7bf6-47aa-99e9-b401f8e013f9",
-            "enabledAudio":true,
-            "enabledVideo":true
-        },
-        "second":{
-            "id":220,
-            "rtmpPullUrl":null,
-            "httpPullUrl":null,
-            "rtmPushUrl":"rtmp://push.huxuyun.com/live/9dc30a98-e31a-4cfe-b966-7d269b0cb48e",
-            "enabledAudio":true,
-            "enabledVideo":true
-        },
-        "third":{
-            "id":221,
-            "rtmpPullUrl":null,
-            "httpPullUrl":null,
-            "rtmPushUrl":"rtmp://push.huxuyun.com/live/1039d76e-aacc-49b6-b9d3-bc7533acb1c9",
-            "enabledAudio":true,
-            "enabledVideo":true
-        },
-        "fourth":{
-            "id":222,
-            "rtmpPullUrl":null,
-            "httpPullUrl":null,
-            "rtmPushUrl":"rtmp://push.huxuyun.com/live/c0e01cbf-5db7-455f-9989-cc6617684f62",
-            "enabledAudio":true,
-            "enabledVideo":true
-        }
-    },
-    "in0":{
-        "id":219,
-        "rtmpPullUrl":null,
-        "httpPullUrl":null,
-        "rtmPushUrl":"rtmp://push.huxuyun.com/live/42b1a2e2-7bf6-47aa-99e9-b401f8e013f9",
-        "enabledAudio":true,
-        "enabledVideo":true
-    },
-    "in1":{
-        "id":220,
-        "rtmpPullUrl":null,
-        "httpPullUrl":null,
-        "rtmPushUrl":"rtmp://push.huxuyun.com/live/9dc30a98-e31a-4cfe-b966-7d269b0cb48e",
-        "enabledAudio":true,
-        "enabledVideo":true
-    },
-    "in2":{
-        "id":221,
-        "rtmpPullUrl":null,
-        "httpPullUrl":null,
-        "rtmPushUrl":"rtmp://push.huxuyun.com/live/1039d76e-aacc-49b6-b9d3-bc7533acb1c9",
-        "enabledAudio":true,
-        "enabledVideo":true
-    },
-    "in3":{
-        "id":222,
-        "rtmpPullUrl":null,
-        "httpPullUrl":null,
-        "rtmPushUrl":"rtmp://push.huxuyun.com/live/c0e01cbf-5db7-455f-9989-cc6617684f62",
-        "enabledAudio":true,
-        "enabledVideo":true
-    }
+    "code":200,
+    "message":"success",
+    "requestId":""
 }
 ```
+
+## 启用画中画输出模式
+
+###请求举例
+```http
+curl -X POST http://localhost:6969/lsp/api/v1/instance/model/pip
+```
+直播源中选择二路，一路作为主画面，另一路作为子画面已小窗的形式呈现在主画面某个位置。
+
+###响应举例
+```http
+{
+    "code":200,
+    "message":"success",
+    "requestId":""
+}
+```
+
+## 启用三分屏输出模式
+
+###请求举例
+```http
+curl -X POST http://localhost:6969/lsp/api/v1/instance/model/three
+```
+直播源中选择三路，经LSP混流后转码为1路输出，最终输出画面包含三个相同大小的视窗，品字型画面。
+
+###响应举例
+```http
+{
+    "code":200,
+    "message":"success",
+    "requestId":""
+}
+```
+
+## 启用四分屏输出模式
+
+###请求举例
+```http
+curl -X POST http://localhost:6969/lsp/api/v1/instance/model/four
+```
+直播源中选择四路，经LSP混流后转码为1路输出，最终输出画面包含四个相同大小的视窗。
+
+###响应举例
+```http
+{
+    "code":200,
+    "message":"success",
+    "requestId":""
+}
+```
+
 
 
 
