@@ -16,8 +16,8 @@
 一路直播流对应多个直播画面，目前支持三分屏直播和四分屏直播。
 
 
-# 规范说明
-LSP云导播台的API接口是临时性的，随着LSP实例的启动而开启，随着LSP实例的销毁而销毁，请求地址为：http://instanceIp:6969/接口路径。<br/>
+# 请求格式
+LSP云导播台的API接口是临时性的，随着LSP实例的启动而开启，随着LSP实例的销毁而销毁，请求地址为：http://instanceIp:6969/接口路径。
 对于GET和POST请求，请求的主体必须是JSON 格式，而且 HTTP Header 的 Content-Type 需要设置为 application/json。
 
 # LOGO接口(LOGO API)
