@@ -1,1 +1,1 @@
-Welcome to the lsp wiki!
+![云导播台](http://localhost:8888/history/img/icon/lsp/%E4%BA%91%E5%AF%BC%E6%92%AD%E5%8F%B0%E6%9E%B6%E6%9E%84%E5%9B%BE.png)
